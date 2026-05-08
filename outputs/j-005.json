@@ -1,0 +1,740 @@
+{
+  "jobId": "j-005",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-011",
+      "score": 0.6685,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility",
+        "React Hook Form",
+        "Zod"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Hook Form, Zod",
+          "weight": 0.1,
+          "value": 0.5
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3 years vs min 3",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility, React Hook Form, Zod",
+          "weight": 0.24,
+          "value": 0.8017
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility, React Hook Form, Zod",
+          "weight": 0.12,
+          "value": 1.0
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Mai Sherif is a 0.67 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility, React Hook Form against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Forms & UX.",
+          "Specializes in form UX, validation, and accessible interaction patterns."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using Error Handling or a closely related tool."
+        ],
+        "summary": "Mai Sherif is a 0.67 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-028",
+      "score": 0.5428,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Forms"
+      ],
+      "missingMustHaveSkills": [
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Forms",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Forms",
+          "weight": 0.24,
+          "value": 0.6898
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Forms",
+          "weight": 0.12,
+          "value": 0.3771
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Khaled Nassar is a 0.54 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Forms against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Security-aware UI.",
+          "Strong at building safe UI patterns (sanitization, safe links, robust inputs)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Accessibility.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Accessibility in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Khaled Nassar is a 0.54 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-030",
+      "score": 0.5236,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8 years vs min 3",
+          "weight": 0.16,
+          "value": 1.0
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.69
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.1789
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Amr Fekry is a 0.52 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Senior Frontend Engineer | React | Product Architecture.",
+          "Senior engineer with strong product architecture, UI state modeling, and quality practices."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Amr Fekry is a 0.52 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-018",
+      "score": 0.5159,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6719
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.2041
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Heba Salah is a 0.52 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Internationalization & UX.",
+          "Builds robust UIs with i18n support and strong user-facing polish."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Heba Salah is a 0.52 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-023",
+      "score": 0.5145,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "7 years vs min 3",
+          "weight": 0.16,
+          "value": 1.0
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6814
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.1251
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Rania Ayman is a 0.51 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Design System Governance.",
+          "Design system lead with strong governance, documentation, and component APIs."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Rania Ayman is a 0.51 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-001",
+      "score": 0.4964,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6656
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.116
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Lina Hassan is a 0.50 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, TypeScript | Design Systems.",
+          "Builds scalable UI component libraries and improves UX consistency across products."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Lina Hassan is a 0.50 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-007",
+      "score": 0.4882,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6455
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.09
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Nour Adel is a 0.49 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React Native + Web | Design Tokens.",
+          "Bridges web and mobile UI systems with consistent tokens and components."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Nour Adel is a 0.49 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-027",
+      "score": 0.4827,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6328
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.0723
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Rawan Tamer is a 0.48 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Mobile-first.",
+          "Mobile-first UI focus with strong layout adaptability and component reuse."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Rawan Tamer is a 0.48 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-020",
+      "score": 0.4723,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3 years vs min 3",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6286
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.0498
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Aya Khaled is a 0.47 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Motion & Micro-interactions.",
+          "Adds tasteful motion and micro-interactions without compromising usability."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Aya Khaled is a 0.47 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-006",
+      "score": 0.4052,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Forms",
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.5
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript",
+          "weight": 0.24,
+          "value": 0.6979
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript",
+          "weight": 0.12,
+          "value": 0.5898
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Kareem Mostafa is a 0.41 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript against the role requirements.",
+          "Headline supports the role focus: Frontend Developer | Angular + React | Enterprise UI.",
+          "Enterprise UI background; comfortable with complex forms and validation."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms, Accessibility.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "nextSteps": [
+          "Add evidence for Forms in the profile or a recent project.",
+          "Highlight any real work using React Hook Form or a closely related tool."
+        ],
+        "summary": "Kareem Mostafa is a 0.41 fit for Frontend Engineer — Forms & Validation UX; strongest where the existing profile overlaps with the role."
+      }
+    }
+  ],
+  "meta": {
+    "approach": "option-b-hybrid-v1",
+    "generatedAt": "2026-05-05T19:20:07Z"
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "jobId": "j-003",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-023",
+      "score": 0.8905,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook",
+        "Accessibility",
+        "Design Tokens",
+        "Monorepos"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Design Tokens, Monorepos",
+          "weight": 0.1,
+          "value": 0.5
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "7 years vs min 4",
+          "weight": 0.16,
+          "value": 0.9625
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Storybook, Accessibility, Design Tokens",
+          "weight": 0.24,
+          "value": 0.7799
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Storybook, Accessibility, Design Tokens",
+          "weight": 0.12,
+          "value": 1.0
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Rania Ayman is a 0.89 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Storybook, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Design System Governance.",
+          "Design system lead with strong governance, documentation, and component APIs."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Visual Regression Testing or a closely related tool."
+        ],
+        "summary": "Rania Ayman is a 0.89 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-001",
+      "score": 0.7989,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 4",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.24,
+          "value": 0.7692
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.12,
+          "value": 0.7949
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Lina Hassan is a 0.80 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Storybook, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, TypeScript | Design Systems.",
+          "Builds scalable UI component libraries and improves UX consistency across products."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Lina Hassan is a 0.80 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-007",
+      "score": 0.7911,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 4",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.24,
+          "value": 0.7385
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.12,
+          "value": 0.8034
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Nour Adel is a 0.79 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Storybook, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React Native + Web | Design Tokens.",
+          "Bridges web and mobile UI systems with consistent tokens and components."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Nour Adel is a 0.79 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-030",
+      "score": 0.5381,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8 years vs min 4",
+          "weight": 0.16,
+          "value": 1.0
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.7238
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.2275
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Amr Fekry is a 0.54 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Senior Frontend Engineer | React | Product Architecture.",
+          "Senior engineer with strong product architecture, UI state modeling, and quality practices."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Add evidence for Storybook in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Amr Fekry is a 0.54 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-014",
+      "score": 0.5289,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook"
+      ],
+      "missingMustHaveSkills": [
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 4",
+          "weight": 0.16,
+          "value": 0.8875
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Storybook",
+          "weight": 0.24,
+          "value": 0.6628
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Storybook",
+          "weight": 0.12,
+          "value": 0.3833
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Mohamed Hany is a 0.53 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Storybook against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Accessibility Advocate.",
+          "Builds accessible, keyboard-friendly UIs and promotes semantic HTML."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Accessibility.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Add evidence for Accessibility in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Mohamed Hany is a 0.53 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-027",
+      "score": 0.5075,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 4",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.712
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.164
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Rawan Tamer is a 0.51 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Mobile-first.",
+          "Mobile-first UI focus with strong layout adaptability and component reuse."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Add evidence for Storybook in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Rawan Tamer is a 0.51 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-018",
+      "score": 0.4901,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 4",
+          "weight": 0.16,
+          "value": 0.8875
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6819
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.0494
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Heba Salah is a 0.49 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Internationalization & UX.",
+          "Builds robust UIs with i18n support and strong user-facing polish."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules."
+        ],
+        "nextSteps": [
+          "Add evidence for Storybook in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Heba Salah is a 0.49 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-011",
+      "score": 0.4541,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3 years vs min 4",
+          "weight": 0.16,
+          "value": 0.45
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6989
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.178
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Mai Sherif is a 0.45 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Forms & UX.",
+          "Specializes in form UX, validation, and accessible interaction patterns."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules.",
+          "Experience is below the target by 1.0 years."
+        ],
+        "nextSteps": [
+          "Add evidence for Storybook in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Mai Sherif is a 0.45 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-004",
+      "score": 0.428,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS Modules"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook",
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.5
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "CSS Modules",
+          "weight": 0.1,
+          "value": 0.25
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6 years vs min 4",
+          "weight": 0.16,
+          "value": 0.925
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS Modules",
+          "weight": 0.24,
+          "value": 0.7335
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS Modules",
+          "weight": 0.12,
+          "value": 0.6592
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Youssef Abdelrahman is a 0.43 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS Modules against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | Vue → React | UI Architecture.",
+          "Experienced in large codebases, migrations, and reusable component patterns."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook, Accessibility.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing."
+        ],
+        "nextSteps": [
+          "Add evidence for Storybook in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Youssef Abdelrahman is a 0.43 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-020",
+      "score": 0.4253,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "CSS Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3 years vs min 4",
+          "weight": 0.16,
+          "value": 0.45
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.24,
+          "value": 0.6508
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.12,
+          "value": 0.0462
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Aya Khaled is a 0.43 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Motion & Micro-interactions.",
+          "Adds tasteful motion and micro-interactions without compromising usability."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, CSS Modules.",
+          "Experience is below the target by 1.0 years."
+        ],
+        "nextSteps": [
+          "Add evidence for Storybook in the profile or a recent project.",
+          "Highlight any real work using Design Tokens or a closely related tool."
+        ],
+        "summary": "Aya Khaled is a 0.43 fit for Frontend Engineer — Design Systems; strongest where the existing profile overlaps with the role."
+      }
+    }
+  ],
+  "meta": {
+    "approach": "option-b-hybrid-v1",
+    "generatedAt": "2026-05-05T19:20:07Z"
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "jobId": "j-001",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-019",
+      "score": 0.8346,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.24,
+          "value": 0.7992
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.12,
+          "value": 0.9114
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Mostafa Rashed is a 0.83 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, React Router against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Maps & Location UI.",
+          "Comfortable integrating external libraries and building location-based UI."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Mostafa Rashed is a 0.83 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-010",
+      "score": 0.7645,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.24,
+          "value": 0.7779
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.12,
+          "value": 0.5131
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Ahmed Saad is a 0.76 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, React Router against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, Node | Full-stack leaning.",
+          "Frontend-first engineer comfortable with building light APIs and mock servers."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Ahmed Saad is a 0.76 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-015",
+      "score": 0.7604,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.24,
+          "value": 0.7682
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.12,
+          "value": 0.5061
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Reem Hossam is a 0.76 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, React Router against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, GraphQL | Data-driven UI.",
+          "Comfortable with data modeling, GraphQL queries, and robust UI states."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Reem Hossam is a 0.76 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-001",
+      "score": 0.6628,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility",
+        "Storybook"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility, Storybook",
+          "weight": 0.1,
+          "value": 0.4
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, Accessibility, Storybook",
+          "weight": 0.24,
+          "value": 0.8018
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, Accessibility, Storybook",
+          "weight": 0.12,
+          "value": 0.9528
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Lina Hassan is a 0.66 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, TypeScript | Design Systems.",
+          "Builds scalable UI component libraries and improves UX consistency across products."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Vitest, React Query, Design Tokens."
+        ],
+        "nextSteps": [
+          "Add evidence for React Router in the profile or a recent project.",
+          "Highlight any real work using Vitest or a closely related tool."
+        ],
+        "summary": "Lina Hassan is a 0.66 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-025",
+      "score": 0.6516,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.3,
+          "value": 1.0
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3 years vs min 3",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, React Router, Vitest",
+          "weight": 0.24,
+          "value": 0.7573
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, React Router, Vitest",
+          "weight": 0.12,
+          "value": 0.3023
+        },
+        {
+          "type": "location_fit",
+          "evidence": "no location match",
+          "weight": 0.08,
+          "value": 0.0
+        }
+      ],
+      "summary": "Nada Mahmoud is a 0.65 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, React Router against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | URL State & Routing.",
+          "Strong at URL-synced filters/search, navigation preservation, and routing patterns."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, React Query, Design Tokens."
+        ],
+        "nextSteps": [
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Nada Mahmoud is a 0.65 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-027",
+      "score": 0.6275,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, Accessibility",
+          "weight": 0.24,
+          "value": 0.7883
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, Accessibility",
+          "weight": 0.12,
+          "value": 0.8002
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Rawan Tamer is a 0.63 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Mobile-first.",
+          "Mobile-first UI focus with strong layout adaptability and component reuse."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Storybook, Vitest, React Query, Design Tokens."
+        ],
+        "nextSteps": [
+          "Add evidence for React Router in the profile or a recent project.",
+          "Highlight any real work using Storybook or a closely related tool."
+        ],
+        "summary": "Rawan Tamer is a 0.63 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-018",
+      "score": 0.5794,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Storybook",
+        "Vitest",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility, React Query",
+          "weight": 0.1,
+          "value": 0.4
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, Accessibility, React Query",
+          "weight": 0.24,
+          "value": 0.744
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, Accessibility, React Query",
+          "weight": 0.12,
+          "value": 0.3698
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Heba Salah is a 0.58 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, Accessibility against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Internationalization & UX.",
+          "Builds robust UIs with i18n support and strong user-facing polish."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Storybook, Vitest, Design Tokens."
+        ],
+        "nextSteps": [
+          "Add evidence for React Router in the profile or a recent project.",
+          "Highlight any real work using Storybook or a closely related tool."
+        ],
+        "summary": "Heba Salah is a 0.58 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-028",
+      "score": 0.5692,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.24,
+          "value": 0.7776
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.12,
+          "value": 0.416
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Khaled Nassar is a 0.57 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Security-aware UI.",
+          "Strong at building safe UI patterns (sanitization, safe links, robust inputs)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query."
+        ],
+        "nextSteps": [
+          "Add evidence for React Router in the profile or a recent project.",
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Khaled Nassar is a 0.57 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-016",
+      "score": 0.5637,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, Vitest",
+          "weight": 0.24,
+          "value": 0.7376
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, Vitest",
+          "weight": 0.12,
+          "value": 0.4045
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Adham Ehab is a 0.56 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, Vitest against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Testing & Quality.",
+          "Quality-driven engineer; comfortable with mocking APIs and testing UI flows."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Accessibility, Storybook, React Query, Design Tokens."
+        ],
+        "nextSteps": [
+          "Add evidence for React Router in the profile or a recent project.",
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Adham Ehab is a 0.56 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-021",
+      "score": 0.5529,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6 years vs min 3",
+          "weight": 0.16,
+          "value": 1.0
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, CSS, React Query",
+          "weight": 0.24,
+          "value": 0.6975
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, CSS, React Query",
+          "weight": 0.12,
+          "value": 0.2965
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Hany Gamal is a 0.55 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, CSS, React Query against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Tables & Filtering.",
+          "Experienced building complex filter/sort UIs and data tables for enterprise apps."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, Design Tokens."
+        ],
+        "nextSteps": [
+          "Add evidence for React Router in the profile or a recent project.",
+          "Highlight any real work using Accessibility or a closely related tool."
+        ],
+        "summary": "Hany Gamal is a 0.55 fit for Frontend Engineer (React) — UI Craft; strongest where the existing profile overlaps with the role."
+      }
+    }
+  ],
+  "meta": {
+    "approach": "option-b-hybrid-v1",
+    "generatedAt": "2026-05-05T19:20:07Z"
+  }
+}

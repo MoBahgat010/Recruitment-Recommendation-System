@@ -1,0 +1,753 @@
+{
+  "jobId": "j-002",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-021",
+      "score": 0.6508,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Testing Library",
+        "React Query",
+        "TanStack Table"
+      ],
+      "missingMustHaveSkills": [
+        "Performance"
+      ],
+      "missingNiceToHaveSkills": [
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query, TanStack Table",
+          "weight": 0.1,
+          "value": 0.4
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6 years vs min 5",
+          "weight": 0.16,
+          "value": 0.88
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Testing Library, React Query, TanStack Table",
+          "weight": 0.24,
+          "value": 0.7394
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Testing Library, React Query, TanStack Table",
+          "weight": 0.12,
+          "value": 0.9976
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Hany Gamal is a 0.65 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Testing Library, React Query against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Tables & Filtering.",
+          "Experienced building complex filter/sort UIs and data tables for enterprise apps."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance.",
+          "Missing nice-to-have skills: Vitest, Code Splitting, Lighthouse."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using Vitest or a closely related tool."
+        ],
+        "summary": "Hany Gamal is a 0.65 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-004",
+      "score": 0.5537,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Testing Library"
+      ],
+      "missingMustHaveSkills": [
+        "Performance"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6 years vs min 5",
+          "weight": 0.16,
+          "value": 0.88
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.24,
+          "value": 0.7753
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.12,
+          "value": 0.3709
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Youssef Abdelrahman is a 0.55 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Testing Library against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | Vue → React | UI Architecture.",
+          "Experienced in large codebases, migrations, and reusable component patterns."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance.",
+          "Missing nice-to-have skills: React Query, Vitest, Code Splitting, Lighthouse."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Youssef Abdelrahman is a 0.55 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-028",
+      "score": 0.5413,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Testing Library"
+      ],
+      "missingMustHaveSkills": [
+        "Performance"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 5",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.24,
+          "value": 0.7585
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.12,
+          "value": 0.3373
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Khaled Nassar is a 0.54 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Testing Library against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Security-aware UI.",
+          "Strong at building safe UI patterns (sanitization, safe links, robust inputs)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance.",
+          "Missing nice-to-have skills: React Query, Vitest, Code Splitting, Lighthouse."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Khaled Nassar is a 0.54 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-016",
+      "score": 0.5084,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Testing Library",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [
+        "Performance"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 5",
+          "weight": 0.16,
+          "value": 0.48
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Testing Library, Vitest",
+          "weight": 0.24,
+          "value": 0.7439
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Testing Library, Vitest",
+          "weight": 0.12,
+          "value": 0.3877
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Adham Ehab is a 0.51 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Testing Library, Vitest against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Testing & Quality.",
+          "Quality-driven engineer; comfortable with mocking APIs and testing UI flows."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance.",
+          "Missing nice-to-have skills: React Query, Code Splitting, Lighthouse, TanStack Table.",
+          "Experience is below the target by 1.0 years."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Adham Ehab is a 0.51 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-014",
+      "score": 0.4971,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Testing Library"
+      ],
+      "missingMustHaveSkills": [
+        "Performance"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 5",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.24,
+          "value": 0.6529
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.12,
+          "value": 0.195
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Mohamed Hany is a 0.50 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Testing Library against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Accessibility Advocate.",
+          "Builds accessible, keyboard-friendly UIs and promotes semantic HTML."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance.",
+          "Missing nice-to-have skills: React Query, Vitest, Code Splitting, Lighthouse."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Mohamed Hany is a 0.50 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-024",
+      "score": 0.492,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Performance"
+      ],
+      "missingMustHaveSkills": [
+        "Testing Library"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Performance",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 5",
+          "weight": 0.16,
+          "value": 0.48
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Performance",
+          "weight": 0.24,
+          "value": 0.7084
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Performance",
+          "weight": 0.12,
+          "value": 0.422
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Eslam Samir is a 0.49 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Performance against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Animations + Performance.",
+          "Balances animations with performance and accessibility considerations."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Testing Library.",
+          "Missing nice-to-have skills: React Query, Vitest, Code Splitting, Lighthouse.",
+          "Experience is below the target by 1.0 years."
+        ],
+        "nextSteps": [
+          "Add evidence for Testing Library in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Eslam Samir is a 0.49 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-030",
+      "score": 0.4573,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Performance",
+        "Testing Library"
+      ],
+      "missingNiceToHaveSkills": [
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.5
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8 years vs min 5",
+          "weight": 0.16,
+          "value": 0.94
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.24,
+          "value": 0.8406
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.12,
+          "value": 0.7604
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Amr Fekry is a 0.46 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, React Query against the role requirements.",
+          "Headline supports the role focus: Senior Frontend Engineer | React | Product Architecture.",
+          "Senior engineer with strong product architecture, UI state modeling, and quality practices."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance, Testing Library.",
+          "Missing nice-to-have skills: Vitest, Code Splitting, Lighthouse, TanStack Table."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using Vitest or a closely related tool."
+        ],
+        "summary": "Amr Fekry is a 0.46 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-012",
+      "score": 0.4461,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Testing Library",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [
+        "Performance"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Testing Library",
+          "weight": 0.3,
+          "value": 0.75
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 5",
+          "weight": 0.16,
+          "value": 0.48
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Testing Library, Vitest",
+          "weight": 0.24,
+          "value": 0.7569
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Testing Library, Vitest",
+          "weight": 0.12,
+          "value": 0.3837
+        },
+        {
+          "type": "location_fit",
+          "evidence": "no location match",
+          "weight": 0.08,
+          "value": 0.0
+        }
+      ],
+      "summary": "Tarek Hamdi is a 0.45 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Testing Library, Vitest against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Component Patterns.",
+          "Clean component decomposition and consistent UI patterns across pages."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance.",
+          "Missing nice-to-have skills: React Query, Code Splitting, Lighthouse, TanStack Table.",
+          "Experience is below the target by 1.0 years."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Tarek Hamdi is a 0.45 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-008",
+      "score": 0.4116,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Code Splitting",
+        "Lighthouse"
+      ],
+      "missingMustHaveSkills": [
+        "Performance",
+        "Testing Library"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Vitest",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.5
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Code Splitting, Lighthouse",
+          "weight": 0.1,
+          "value": 0.4
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 5",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Code Splitting, Lighthouse",
+          "weight": 0.24,
+          "value": 0.759
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Code Splitting, Lighthouse",
+          "weight": 0.12,
+          "value": 0.9521
+        },
+        {
+          "type": "location_fit",
+          "evidence": "no location match",
+          "weight": 0.08,
+          "value": 0.0
+        }
+      ],
+      "summary": "Hassan Magdy is a 0.41 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Code Splitting, Lighthouse against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, Web Performance | Core Web Vitals.",
+          "Performance-focused frontend engineer; strong on bundle size and rendering efficiency."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance, Testing Library.",
+          "Missing nice-to-have skills: React Query, Vitest, TanStack Table."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Hassan Magdy is a 0.41 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-006",
+      "score": 0.3691,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Performance",
+        "Testing Library"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Vitest",
+        "Code Splitting",
+        "Lighthouse",
+        "TanStack Table"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.5
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 5",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript",
+          "weight": 0.24,
+          "value": 0.7193
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript",
+          "weight": 0.12,
+          "value": 0.289
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Kareem Mostafa is a 0.37 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript against the role requirements.",
+          "Headline supports the role focus: Frontend Developer | Angular + React | Enterprise UI.",
+          "Enterprise UI background; comfortable with complex forms and validation."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Performance, Testing Library.",
+          "Missing nice-to-have skills: React Query, Vitest, Code Splitting, Lighthouse."
+        ],
+        "nextSteps": [
+          "Add evidence for Performance in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Kareem Mostafa is a 0.37 fit for Senior Frontend Engineer — Performance & Data; strongest where the existing profile overlaps with the role."
+      }
+    }
+  ],
+  "meta": {
+    "approach": "option-b-hybrid-v1",
+    "generatedAt": "2026-05-05T19:20:07Z"
+  }
+}

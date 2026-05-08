@@ -1,0 +1,740 @@
+{
+  "jobId": "j-004",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-005",
+      "score": 0.5519,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "D3",
+        "Recharts"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "D3, Recharts",
+          "weight": 0.1,
+          "value": 0.4
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, D3, Recharts",
+          "weight": 0.24,
+          "value": 0.8396
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, D3, Recharts",
+          "weight": 0.12,
+          "value": 1.0
+        },
+        {
+          "type": "location_fit",
+          "evidence": "no location match",
+          "weight": 0.08,
+          "value": 0.0
+        }
+      ],
+      "summary": "Mariam Fathy is a 0.55 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, D3, Recharts against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, D3 | Data Visualization.",
+          "Builds dashboards and data-heavy UIs with a focus on clarity and interaction."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: React Query, URL State, Performance."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using React Query or a closely related tool."
+        ],
+        "summary": "Mariam Fathy is a 0.55 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-021",
+      "score": 0.5061,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6 years vs min 3",
+          "weight": 0.16,
+          "value": 1.0
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.24,
+          "value": 0.6771
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.12,
+          "value": 0.4164
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Hany Gamal is a 0.51 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, React Query against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Tables & Filtering.",
+          "Experienced building complex filter/sort UIs and data tables for enterprise apps."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, URL State, Performance."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Hany Gamal is a 0.51 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-030",
+      "score": 0.4912,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8 years vs min 3",
+          "weight": 0.16,
+          "value": 1.0
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.24,
+          "value": 0.6843
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.12,
+          "value": 0.2792
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Amr Fekry is a 0.49 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, React Query against the role requirements.",
+          "Headline supports the role focus: Senior Frontend Engineer | React | Product Architecture.",
+          "Senior engineer with strong product architecture, UI state modeling, and quality practices."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, URL State, Performance."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Amr Fekry is a 0.49 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-015",
+      "score": 0.4819,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript",
+          "weight": 0.24,
+          "value": 0.7471
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript",
+          "weight": 0.12,
+          "value": 0.2776
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Reem Hossam is a 0.48 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React, GraphQL | Data-driven UI.",
+          "Comfortable with data modeling, GraphQL queries, and robust UI states."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, URL State."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Reem Hossam is a 0.48 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-006",
+      "score": 0.4767,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript",
+          "weight": 0.24,
+          "value": 0.6943
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript",
+          "weight": 0.12,
+          "value": 0.2832
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Kareem Mostafa is a 0.48 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript against the role requirements.",
+          "Headline supports the role focus: Frontend Developer | Angular + React | Enterprise UI.",
+          "Enterprise UI background; comfortable with complex forms and validation."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, URL State."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Kareem Mostafa is a 0.48 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-019",
+      "score": 0.4699,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript",
+          "weight": 0.24,
+          "value": 0.7287
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript",
+          "weight": 0.12,
+          "value": 0.2122
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Mostafa Rashed is a 0.47 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Maps & Location UI.",
+          "Comfortable integrating external libraries and building location-based UI."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, URL State."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Mostafa Rashed is a 0.47 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-028",
+      "score": 0.4664,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "none",
+          "weight": 0.1,
+          "value": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript",
+          "weight": 0.24,
+          "value": 0.6708
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript",
+          "weight": 0.12,
+          "value": 0.2416
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Khaled Nassar is a 0.47 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Security-aware UI.",
+          "Strong at building safe UI patterns (sanitization, safe links, robust inputs)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, URL State."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Khaled Nassar is a 0.47 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-024",
+      "score": 0.4602,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Performance"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "URL State"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Performance",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4 years vs min 3",
+          "weight": 0.16,
+          "value": 0.9
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, Performance",
+          "weight": 0.24,
+          "value": 0.6631
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, Performance",
+          "weight": 0.12,
+          "value": 0.1602
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Eslam Samir is a 0.46 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, Performance against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Animations + Performance.",
+          "Balances animations with performance and accessibility considerations."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, URL State."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Eslam Samir is a 0.46 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-026",
+      "score": 0.4583,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3 years vs min 3",
+          "weight": 0.16,
+          "value": 0.85
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.24,
+          "value": 0.6651
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.12,
+          "value": 0.1912
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Hossam Yasser is a 0.46 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, React Query against the role requirements.",
+          "Headline supports the role focus: Frontend Developer | React | UI + API Integration.",
+          "Solid API integration and UI states; pragmatic approach to features."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, URL State, Performance."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Hossam Yasser is a 0.46 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    },
+    {
+      "candidateId": "c-018",
+      "score": 0.4528,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "URL State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3,
+          "value": 0.6667
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.1,
+          "value": 0.2
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5 years vs min 3",
+          "weight": 0.16,
+          "value": 0.95
+        },
+        {
+          "type": "semantic_similarity",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.24,
+          "value": 0.6526
+        },
+        {
+          "type": "lexical_overlap",
+          "evidence": "React, TypeScript, React Query",
+          "weight": 0.12,
+          "value": 0.0688
+        },
+        {
+          "type": "location_fit",
+          "evidence": "Cairo, Egypt",
+          "weight": 0.08,
+          "value": 1.0
+        }
+      ],
+      "summary": "Heba Salah is a 0.45 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role.",
+      "insights": {
+        "strengths": [
+          "Matches React, TypeScript, React Query against the role requirements.",
+          "Headline supports the role focus: Frontend Engineer | React | Internationalization & UX.",
+          "Builds robust UIs with i18n support and strong user-facing polish."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, URL State, Performance."
+        ],
+        "nextSteps": [
+          "Add evidence for Data Visualization in the profile or a recent project.",
+          "Highlight any real work using D3 or a closely related tool."
+        ],
+        "summary": "Heba Salah is a 0.45 fit for Frontend Engineer — Data Visualization; strongest where the existing profile overlaps with the role."
+      }
+    }
+  ],
+  "meta": {
+    "approach": "option-b-hybrid-v1",
+    "generatedAt": "2026-05-05T19:20:07Z"
+  }
+}
